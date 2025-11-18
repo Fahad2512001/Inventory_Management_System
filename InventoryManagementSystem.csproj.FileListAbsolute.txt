@@ -1,0 +1,92 @@
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe.config
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.pdb
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.LoginForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.Properties.Resources.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.GenerateResource.cache
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.exe
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.pdb
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerButton.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.MainForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserModuleForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerModuleForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryModuleForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductModuleForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderModuleForm.resources
+C:\Users\acer\source\repos\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.WelcomeForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe.config
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerButton.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.LoginForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.MainForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.Properties.Resources.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.WelcomeForm.resources
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.GenerateResource.cache
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\IMS\InventoryManagementSystem\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe.config
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerButton.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.LoginForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.MainForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.Properties.Resources.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserModuleForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.WelcomeForm.resources
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.GenerateResource.cache
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\Group Assignment WP Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe.config
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\bin\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CategoryForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerButton.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.CustomerForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.LoginForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.MainForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.OrderForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ProductForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.Properties.Resources.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.UserForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.WelcomeForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.GenerateResource.cache
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.exe
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.pdb
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ModifyingCategoryForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ModifyingCustomerForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ModifyingOrderForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ModifyingProductForm.resources
+C:\Users\FAHAD TAHIR\Desktop\WP Assignment Muhammad Fahad and Maaz Bin Khalid\Inventory Management System\InventoryManagementSystem\obj\Debug\InventoryManagementSystem.ModifyingUserForm.resources
